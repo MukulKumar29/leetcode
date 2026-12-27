@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MukulKumar29/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0427-construct-quad-tree](https://github.com/MukulKumar29/leetcode/tree/master/0427-construct-quad-tree) |
+| [0997-find-the-town-judge](https://github.com/MukulKumar29/leetcode/tree/master/0997-find-the-town-judge) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -138,8 +139,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MukulKumar29/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0997-find-the-town-judge](https://github.com/MukulKumar29/leetcode/tree/master/0997-find-the-town-judge) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/MukulKumar29/leetcode/tree/master/0337-house-robber-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/MukulKumar29/leetcode/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
