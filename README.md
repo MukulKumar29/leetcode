@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/MukulKumar29/leetcode/tree/master/0009-palindrome-number) |
+| [3894-traffic-signal-color](https://github.com/MukulKumar29/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/MukulKumar29/leetcode/tree/master/0572-subtree-of-another-tree) |
+| [3894-traffic-signal-color](https://github.com/MukulKumar29/leetcode/tree/master/3894-traffic-signal-color) |
 ## Hash Function
 |  |
 | ------- |
@@ -113,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0427-construct-quad-tree](https://github.com/MukulKumar29/leetcode/tree/master/0427-construct-quad-tree) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/MukulKumar29/leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
